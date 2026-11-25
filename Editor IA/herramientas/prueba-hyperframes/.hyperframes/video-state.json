@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "historyId": "340ec12f-38c6-4d4c-a947-592759ed52d5",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/root/.cache/hyperframes/history/340ec12f-38c6-4d4c-a947-592759ed52d5/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "CLAUDE.md": {
+      "hash": "729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb",
+      "content": "/root/.cache/hyperframes/history/340ec12f-38c6-4d4c-a947-592759ed52d5/blobs/72/729e31835a21c7b42ee006e2aacc63016abc05d26883f871ad3bf206943f2cfb"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "/root/.cache/hyperframes/history/340ec12f-38c6-4d4c-a947-592759ed52d5/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "cb0dfb31fd0af45d010db499254ec44c5e6afb285e3aced875ac7201c7b7d857",
+      "content": "/root/.cache/hyperframes/history/340ec12f-38c6-4d4c-a947-592759ed52d5/blobs/cb/cb0dfb31fd0af45d010db499254ec44c5e6afb285e3aced875ac7201c7b7d857"
+    },
+    "meta.json": {
+      "hash": "8f56f583e27c6fe8c739c4f3ca969a8d6c091694b5721382a5cfc4baf82c94b2",
+      "content": "/root/.cache/hyperframes/history/340ec12f-38c6-4d4c-a947-592759ed52d5/blobs/8f/8f56f583e27c6fe8c739c4f3ca969a8d6c091694b5721382a5cfc4baf82c94b2"
+    },
+    "package.json": {
+      "hash": "939d483f93b5cb06a7842121aaa44f1f78d06e1a11872e3e19c13280b77b8c8d",
+      "content": "/root/.cache/hyperframes/history/340ec12f-38c6-4d4c-a947-592759ed52d5/blobs/93/939d483f93b5cb06a7842121aaa44f1f78d06e1a11872e3e19c13280b77b8c8d"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "519e06db-a24f-427b-b49a-c7007e4b9022",
+      "completedAt": 1795563226493,
+      "output": "/home/user/Practicando_Tec_IA/Editor IA/temporales/test_hyperframes.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
